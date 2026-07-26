@@ -16,30 +16,6 @@
   <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-informational?style=flat-square&logo=googlemaps&logoColor=white"/>
 </p>
 
-<!-- ====================== 3. CODE-BLOCK ABOUT ME ====================== -->
-```java
-public class Sandhiya {
-
-    private String name             = "Sandhiya P";
-    private String location         = "Bengaluru, India";
-    private String degree           = "B.E. Electronics and Communication Engineering";
-
-    private String[] stack          = {
-        "Core Java", "JSP", "Servlets", "JDBC",
-        "MySQL", "HTML", "CSS", "JavaScript"
-    };
-
-    private String[] currentlyLearning = {
-        "Microsoft ASP.NET", "Full Stack Web Development @ Tap Academy"
-    };
-
-    private String funFact          = "Built a food delivery web app with zero client-side JavaScript!";
-
-    public String motto() {
-        return "Design. Code. Collaborate. Ship.";
-    }
-}
-```
 
 <!-- ====================== 4. TECH BADGES ====================== -->
 ### 🛠️ Tech Stack
